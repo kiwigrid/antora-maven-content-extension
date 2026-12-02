@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.8.3](https://github.com/kiwigrid/antora-maven-content-extension/compare/v1.8.2...v1.8.3) (2026-12-02)
+
+
+### 🧹 Miscellaneous Chores
+
+* Update Node.js version in .nvmrc to 24 ([#369](https://github.com/kiwigrid/antora-maven-content-extension/issues/369)) ([9059a59](https://github.com/kiwigrid/antora-maven-content-extension/commit/9059a59c2401a5b30ae2c614918cb0b6967be7b9))
+
 ## [1.8.2](https://github.com/kiwigrid/antora-maven-content-extension/compare/v1.8.1...v1.8.2) (2026-12-02)
 
 
