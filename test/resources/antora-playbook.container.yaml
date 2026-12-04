@@ -7,6 +7,9 @@ antora:
         - groupId: "com.example"
           artifactId: "module"
           includePrerelease: false
+        - groupId: "com.example"
+          artifactId: "tgz-module"
+          extension: "tgz"
 runtime:
   log:
     level: all
