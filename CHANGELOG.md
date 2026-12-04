@@ -1,5 +1,19 @@
 # Changelog
 
+## [1.8.4](https://github.com/kiwigrid/antora-maven-content-extension/compare/v1.8.3...v1.8.4) (2026-12-04)
+
+
+### 🐛 Bug Fixes
+
+* extract tgz artifacts with tar-fs again ([#375](https://github.com/kiwigrid/antora-maven-content-extension/issues/375)) ([fd0995c](https://github.com/kiwigrid/antora-maven-content-extension/commit/fd0995c78bba742c2c92c600c2c80a60b1de468e))
+
+
+### 🧹 Miscellaneous Chores
+
+* **deps-dev:** bump testcontainers from 12.0.1 to 12.2.2 ([#366](https://github.com/kiwigrid/antora-maven-content-extension/issues/366)) ([23c6f4e](https://github.com/kiwigrid/antora-maven-content-extension/commit/23c6f4e824f98c9a7ec291d90c67d9fb00a0d717))
+* **deps:** bump cross-spawn from 7.0.6 to 7.1.2 ([#371](https://github.com/kiwigrid/antora-maven-content-extension/issues/371)) ([0f7ede3](https://github.com/kiwigrid/antora-maven-content-extension/commit/0f7ede3312a69b30230f99b64f475cb608fe636c))
+* **deps:** bump tar from 8.0.2 to 8.0.3 ([#373](https://github.com/kiwigrid/antora-maven-content-extension/issues/373)) ([c484842](https://github.com/kiwigrid/antora-maven-content-extension/commit/c4848421ec7efd96765c6612d01b3ccf3c71adc1))
+
 ## [1.8.3](https://github.com/kiwigrid/antora-maven-content-extension/compare/v1.8.2...v1.8.3) (2026-12-02)
 
 
