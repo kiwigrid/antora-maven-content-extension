@@ -65,7 +65,11 @@ describe('Maven Content Extension', function () {
         "3.1.8",
         "3.1.9",
         "3.1.10",
-        "3.1.12"
+        "3.1.12",
+        "3.2.0",
+        "3.2.1",
+        "3.2.2",
+        "3.2.3"
     ];
 
     const packFileName = `kiwigrid-antora-maven-content-${packageJson.version}.tgz`
@@ -144,6 +148,8 @@ RUN yarn global add --ignore-engines /${packFileName}`));
             expect(file(join(siteDir, 'test-component', 'index.html')))
                 .to.contain('Hello World from the test component.')
                 .and.to.contain(`Antora ${version}`)
+            expect(file(join(siteDir, 'tgz-component', 'index.html')))
+                .to.contain('Hello World from the tgz component.')
         })
     })
 

@@ -4,6 +4,7 @@ import tdChai from 'testdouble-chai';
 use(tdChai(td));
 import { Readable, Writable } from 'stream';
 import { EventEmitter } from 'events';
+import { gzipSync } from 'zlib';
 import process from 'process';
 import { createRequire } from 'module';
 
@@ -17,7 +18,7 @@ describe('MavenClient', function () {
     let MavenClient;
     let MavenRepository;
     let MavenArtifact;
-    let fs, http, https, tar, unzip;
+    let fs, http, https, tarFs, unzip;
 
     // A helper to create a mock HTTP/HTTPS response stream
     function mockResponse(statusCode, headers = {}, body = '') {
@@ -48,8 +49,8 @@ describe('MavenClient', function () {
         http = td.replace('node:http', { request: td.func('httpRequest') });
         https = td.replace('node:https', { request: td.func('httpsRequest') });
 
-        const fakeTar = { extract: td.func() };
-        tar = td.replace('tar', fakeTar);
+        const fakeTarFs = { extract: td.func() };
+        tarFs = td.replace('tar-fs', fakeTarFs);
 
         const fakeUnzip = { Extract: td.func() };
         unzip = td.replace('unzip-stream', fakeUnzip);
@@ -76,7 +77,7 @@ describe('MavenClient', function () {
         it('should handle tgz archives', async function () {
             const repository = new MavenRepository({ baseUrl: 'http://localhost' });
             const artifact = new MavenArtifact({ groupId: 'com.example', artifactId: 'dummy', version: '1.0.0', extension: 'tgz' });
-            const response = mockResponse(200, {}, 'dummy-tgz-content');
+            const response = mockResponse(200, {}, gzipSync('dummy-tgz-content'));
 
             const requestStream = new EventEmitter();
             requestStream.end = td.func();
@@ -88,7 +89,7 @@ describe('MavenClient', function () {
                 });
 
             const fakeTarStream = mockWritableStream();
-            td.when(tar.extract({ cwd: '/tmp' })).thenReturn(fakeTarStream);
+            td.when(tarFs.extract('/tmp')).thenReturn(fakeTarStream);
 
             await client.downloadAndExtract(repository, '/tmp', artifact);
 

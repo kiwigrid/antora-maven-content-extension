@@ -32,7 +32,11 @@ describe('Maven Content Extension', function () {
         ["3.1.8", 'antoracli-318', 'antoragen-318'],
         ["3.1.9", 'antoracli-319', 'antoragen-319'],
         ["3.1.10", 'antoracli-3110', 'antoragen-3110'],
-        ["3.1.12", 'antoracli-3112', 'antoragen-3112']
+        ["3.1.12", 'antoracli-3112', 'antoragen-3112'],
+        ["3.2.0", 'antoracli-320', 'antoragen-320'],
+        ["3.2.1", 'antoracli-321', 'antoragen-321'],
+        ["3.2.2", 'antoracli-322', 'antoragen-322'],
+        ["3.2.3", 'antoracli-323', 'antoragen-323']
     ];
 
     let testTmpDir;
@@ -102,6 +106,8 @@ describe('Maven Content Extension', function () {
             expect(file(join(siteDir, 'test-component', 'index.html')))
                 .to.contain('Hello World from the test component.')
                 .and.to.contain(`Antora ${name}`)
+            expect(file(join(siteDir, 'tgz-component', 'index.html')))
+                .to.contain('Hello World from the tgz component.')
         })
     })
 
