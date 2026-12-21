@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.8.5](https://github.com/kiwigrid/antora-maven-content-extension/compare/v1.8.4...v1.8.5) (2026-12-21)
+
+
+### 🧹 Miscellaneous Chores
+
+* **deps-dev:** bump testcontainers from 12.2.2 to 12.2.3 ([#378](https://github.com/kiwigrid/antora-maven-content-extension/issues/378)) ([bfd0631](https://github.com/kiwigrid/antora-maven-content-extension/commit/bfd063148ab601f8dc0af16122f6ac27edc9fae2))
+* **deps:** bump unzip-stream from 0.3.4 to 0.4.0 ([#376](https://github.com/kiwigrid/antora-maven-content-extension/issues/376)) ([d491a02](https://github.com/kiwigrid/antora-maven-content-extension/commit/d491a02b1d1b0c4be2d4feb11b05b338cd209d5b))
+
 ## [1.8.4](https://github.com/kiwigrid/antora-maven-content-extension/compare/v1.8.3...v1.8.4) (2026-12-04)
 
 
